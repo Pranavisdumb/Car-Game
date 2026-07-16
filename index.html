@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no">
+  <title>Love Drive 3D 💖 A Romantic 3D Adventure</title>
+  <meta name="description"
+    content="A stunning low-poly 3D driving experience inspired by Bruno Simon. Explore colorful worlds and deliver the love letter!">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <div id="splash">
+    <div class="splash-bg"></div>
+    <div class="splash-particles" aria-hidden="true">
+      <span>💖</span><span>🚗</span><span>💌</span><span>🎁</span><span>🌸</span>
+      <span>💕</span><span>✨</span><span>🌲</span><span>💖</span><span>🚗</span>
+    </div>
+    <div class="splash-content">
+      <div class="splash-badge">3D Experience</div>
+      <h1 id="splash-title">Love Drive</h1>
+      <p id="splash-subtitle">Drive through dreamy toy worlds &amp; deliver your love letter</p>
+    </div>
+  </div>
+
+  <div id="vignette"></div>
+
+  <canvas id="speed-lines"></canvas>
+
+  <div id="ui-overlay">
+    <div id="score-panel">
+      <div id="heart-icon">🎁</div>
+      <div id="score-count">0</div>
+    </div>
+
+
+    <div id="world-toast"></div>
+    <div id="milestone-msg"></div>
+
+    <div id="controls-info">
+      <span class="desktop-controls">WASD / Arrows · Shift to boost · L lights · 1-6 worlds</span>
+      <span class="mobile-controls">Tap controls · Hold Shift to boost!</span>
+    </div>
+  </div>
+
+  <div id="love-modal" class="modal-overlay">
+    <div class="modal-card">
+      <button class="close-modal" id="close-modal" aria-label="Close message">✕</button>
+
+      <div class="modal-love-banner">
+        <div class="modal-hearts-row" aria-hidden="true">
+          <span class="mh mh1">💖</span>
+          <span class="mh mh2">💕</span>
+          <span class="mh mh3">❤️</span>
+          <span class="mh mh4">💗</span>
+          <span class="mh mh5">💖</span>
+        </div>
+        <h1 class="modal-love-title">I LOVE YOU</h1>
+        <div class="modal-hearts-row" aria-hidden="true">
+          <span class="mh mh5">💕</span>
+          <span class="mh mh3">💖</span>
+          <span class="mh mh1">❤️</span>
+          <span class="mh mh4">💗</span>
+          <span class="mh mh2">💕</span>
+        </div>
+      </div>
+
+      <div class="modal-body">
+        <p class="modal-prompt">Add your personal message:</p>
+        <textarea id="love-message" maxlength="250"
+          placeholder="Write something sweet...">To my favorite person, every road is better with you by my side. You make my heart race more than any engine ever could. 💖</textarea>
+        <p class="modal-footer-note">Screenshot &amp; share with your special someone 💌</p>
+      </div>
+      <button class="save-modal-btn" id="save-modal-btn">Keep Driving 💖</button>
+    </div>
+  </div>
+
+  <div id="mobile-steering-pad">
+    <button class="ctrl-btn" id="btn-left" aria-label="Steer Left">◀</button>
+    <button class="ctrl-btn" id="btn-right" aria-label="Steer Right">▶</button>
+  </div>
+
+  <div id="mobile-pedal-pad">
+    <button class="ctrl-btn" id="btn-reverse" aria-label="Reverse">⬇</button>
+    <button class="ctrl-btn gas-btn" id="btn-gas" aria-label="Gas">⬆</button>
+  </div>
+
+  <button id="mobile-light-btn" aria-label="Toggle headlights">💡</button>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+  <script src="script.js"></script>
+</body>
+
+</html>
